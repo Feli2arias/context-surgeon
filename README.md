@@ -37,12 +37,17 @@ and a vague instruction to "fix the bug"]
 
 ## Install
 
+**Personal install** (available in every project):
+
 ```bash
 mkdir -p ~/.claude/skills/context-surgeon
-curl -o ~/.claude/skills/context-surgeon/SKILL.md \
+curl -fsSL -o ~/.claude/skills/context-surgeon/SKILL.md \
   https://raw.githubusercontent.com/Feli2arias/context-surgeon/main/SKILL.md
-/context-surgeon
 ```
+
+**Project install** (shared with your team via the repo): run the same commands from the project root, replacing `~/.claude/skills` with `.claude/skills`.
+
+Start a new Claude Code session so the skill is picked up. Claude loads it automatically when the task matches its description, or you can invoke it manually with `/context-surgeon`.
 
 ---
 
